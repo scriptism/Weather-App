@@ -1,3 +1,3 @@
 ﻿# Weather-App- API 💪
-# More  explanations to be added later
+# More  details to be added later
 # Last Edition 30.12.2026
